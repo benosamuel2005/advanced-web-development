@@ -1,0 +1,23 @@
+
+@baseUrl = http://localhost:8080
+@trainerId = 2
+@courseId = 1
+
+### Get all courses
+GET {{baseUrl}}/api/courses
+Accept: application/json
+
+### Get a single course
+GET {{baseUrl}}/api/courses/{{courseId}}
+Accept: application/json
+
+### Create a new test course
+POST {{baseUrl}}/api/courses
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Week 7 API Practical Test",
+  "capacity": 25,
+  "trainerId": {{trainerId}}
+}
